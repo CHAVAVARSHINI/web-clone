@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <h2 class="logo">Nova</h2>
+
+    <a class="active" href="index.html">Dashboard</a>
+    <a href="transactions.html">Transactions</a>
+    <a href="analytics.html">Analytics</a>
+    <a href="mycards.html">My Cards</a>
+    <a href="settings.html">Settings</a>
+
+    <div class="upgrade">
+        <p>Upgrade to Pro</p>
+        <button>Upgrade Now</button>
+    </div>
+</div>
+
+<!-- Main -->
+<div class="main">
+
+    <!-- Topbar -->
+    <div class="topbar">
+        <div>
+            <h2>Good morning, John</h2>
+            <p>Here's what's happening with your finances</p>
+        </div>
+        <div class="profile">John Doe</div>
+    </div>
+
+    <!-- TOP CARDS (NEW DESIGN) -->
+    <div class="stats-cards">
+
+        <div class="stat-card balance">
+            <div class="card-head">
+                <div class="icon">💳</div>
+                <span class="badge">↗ 2.4%</span>
+            </div>
+            <p>Total Balance</p>
+            <h2>$24,563.89</h2>
+        </div>
+
+        <div class="stat-card">
+            <div class="card-head">
+                <div class="icon blue">📈</div>
+                <span class="badge green">↗ 8.2%</span>
+            </div>
+            <p>Income</p>
+            <h2>$8,249.50</h2>
+        </div>
+
+        <div class="stat-card">
+            <div class="card-head">
+                <div class="icon blue">📉</div>
+                <span class="badge red">↘ 3.1%</span>
+            </div>
+            <p>Expenses</p>
+            <h2>$3,842.75</h2>
+        </div>
+
+        <div class="stat-card">
+            <div class="card-head">
+                <div class="icon blue">🐷</div>
+                <span class="badge green">↗ 5.8%</span>
+            </div>
+            <p>Savings</p>
+            <h2>$12,450.00</h2>
+        </div>
+
+    </div>
+
+    <!-- Graph + Quick Transfer -->
+    <div class="middle">
+
+        <div class="chart-box">
+            <h3>Spending Activity</h3>
+
+            <svg viewBox="0 0 800 300" class="area-chart">
+                <path d="M60 180
+                         C140 210,200 230,260 190
+                         C320 140,360 120,420 160
+                         C480 200,540 80,600 90
+                         C660 150,700 200,760 220
+                         L760 260 L60 260 Z"
+                      class="area-fill"/>
+
+                <path d="M60 180
+                         C140 210,200 230,260 190
+                         C320 140,360 120,420 160
+                         C480 200,540 80,600 90
+                         C660 150,700 200,760 220"
+                      class="area-line"/>
+            </svg>
+        </div>
+
+        <div class="transfer">
+            <h3>Quick Transfer</h3>
+            <input type="text" placeholder="Recipient Name">
+            <input type="number" placeholder="Amount">
+            <button>Send Money</button>
+        </div>
+
+    </div>
+
+    <!-- Transactions -->
+    <div class="transactions">
+        <h3>Recent Transactions</h3>
+
+        <div class="row">
+            <span>Apple Store</span>
+            <span>$999.00</span>
+        </div>
+
+        <div class="row green">
+            <span>Salary Deposit</span>
+            <span>+ $5,200.00</span>
+        </div>
+
+        <div class="row">
+            <span>Uber Eats</span>
+            <span>$32.50</span>
+        </div>
+
+        <div class="row">
+            <span>Netflix</span>
+            <span>$15.99</span>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

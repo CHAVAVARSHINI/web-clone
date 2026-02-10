@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Cards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <div class="logo">⚡ Nova</div>
+
+    <a href="index.html">Dashboard</a>
+    <a href="transactions.html">Transactions</a>
+    <a href="analytics.html">Analytics</a>
+    <a class="active" href="mycards.html">My Cards</a>
+    <a href="settings.html">Settings</a>
+</div>
+
+<!-- Main -->
+<div class="main">
+
+    <!-- Topbar -->
+    <div class="topbar">
+        <div>
+            <h2>My Cards</h2>
+            <p>Manage your payment methods</p>
+        </div>
+        <div class="profile">John Doe</div>
+    </div>
+
+    <!-- Card Carousel -->
+    <div class="card-carousel">
+        <button onclick="prevCard()">❮</button>
+        <img id="cardImage" src="https://i.imgur.com/7kYz9YB.png">
+        <button onclick="nextCard()">❯</button>
+    </div>
+
+    <!-- Bottom Section -->
+    <div class="bottom-section">
+
+        <!-- Card Settings -->
+        <div class="box">
+            <h3>Card Settings</h3>
+
+            <div class="row">
+                <span>Freeze Card</span>
+                <input type="checkbox">
+            </div>
+
+            <div class="row">
+                <span>Online Payments</span>
+                <input type="checkbox" checked>
+            </div>
+
+            <div class="row">
+                <span>Contactless</span>
+                <input type="checkbox" checked>
+            </div>
+
+            <!-- SLIDER -->
+            <div class="limit-slider">
+                <div class="limit-header">
+                    <span>Daily Spending Limit</span>
+                    <strong id="limitValue">$3,500</strong>
+                </div>
+
+                <input
+                    type="range"
+                    min="0"
+                    max="10000"
+                    step="500"
+                    value="3500"
+                    id="limitRange"
+                    oninput="updateLimit(this.value)"
+                >
+
+                <div class="limit-scale">
+                    <span>$0</span>
+                    <span>$10,000</span>
+                </div>
+            </div>
+        </div> <!-- ✅ CLOSED Card Settings box -->
+
+        <!-- Card Details -->
+        <div class="box">
+            <h3>Card Details</h3>
+
+            <div class="row">
+                <span>Card Type</span>
+                <strong id="type">Visa</strong>
+            </div>
+
+            <div class="row">
+                <span>Card Number</span>
+                <strong id="number">•••• 4532</strong>
+            </div>
+
+            <div class="row">
+                <span>Expiry Date</span>
+                <strong id="expiry">12/26</strong>
+            </div>
+
+            <div class="row">
+                <span>Status</span>
+                <strong class="active-status">Active</strong>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

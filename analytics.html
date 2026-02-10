@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Analytics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <div class="brand">
+        <div class="logo">⚡</div>
+        <div>
+            <h3>Nova</h3>
+            <p>Financial</p>
+        </div>
+    </div>
+
+    <a href="index.html">Dashboard</a>
+    <a href="transactions.html">Transactions</a>
+    <a class="active" href="analytics.html">Analytics</a>
+    <a href="mycards.html">My Cards</a>
+    <a href="settings.html">Settings</a>
+
+    <div class="upgrade">
+        <p>Upgrade to Pro</p>
+        <span>Get advanced insights<br>and unlimited transactions</span>
+        <button>Upgrade Now</button>
+    </div>
+</div>
+
+<!-- Main -->
+<div class="main">
+
+    <!-- Header -->
+    <div class="analytics-header">
+        <div>
+            <h2>Analytics</h2>
+            <p class="subtitle">Insights into your spending habits</p>
+        </div>
+        <div class="top-actions">
+            <input type="text" placeholder="Search...">
+            <div class="profile">John Doe</div>
+        </div>
+    </div>
+
+    <!-- Top Section -->
+    <div class="analytics-top">
+
+        <!-- Donut -->
+        <div class="box">
+            <h3>Spending by Category</h3>
+
+            <div class="donut-wrap">
+                <svg viewBox="0 0 36 36" class="donut">
+                    <circle cx="18" cy="18" r="15.9" class="donut-bg"/>
+                    <circle cx="18" cy="18" r="15.9" class="donut-ring shopping"/>
+                    <circle cx="18" cy="18" r="15.9" class="donut-ring bills"/>
+                    <circle cx="18" cy="18" r="15.9" class="donut-ring food"/>
+                    <circle cx="18" cy="18" r="15.9" class="donut-ring entertainment"/>
+                </svg>
+
+                <div class="legend">
+                    <p><span class="dot blue"></span> Shopping 34%</p>
+                    <p><span class="dot red"></span> Bills 24%</p>
+                    <p><span class="dot orange"></span> Food 19%</p>
+                    <p><span class="dot purple"></span> Entertainment 8%</p>
+                    <p><span class="dot cyan"></span> Health 4%</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Budget -->
+        <div class="box">
+            <h3>Monthly Budget</h3>
+
+            <div class="budget">
+                <p>Shopping <span>$1250 / $1500</span></p>
+                <div class="bar"><div style="width:83%"></div></div>
+
+                <p>Food & Dining <span>$680 / $800</span></p>
+                <div class="bar"><div style="width:85%"></div></div>
+
+                <p>Transport <span class="danger">$420 / $400</span></p>
+                <div class="bar red"><div style="width:100%"></div></div>
+                <small class="danger">Over budget by $20</small>
+
+                <p>Entertainment <span>$280 / $300</span></p>
+                <div class="bar"><div style="width:93%"></div></div>
+
+                <p>Bills & Utilities <span>$890 / $1000</span></p>
+                <div class="bar"><div style="width:89%"></div></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ✅ REPLACED GRAPH (ALL POINTS) -->
+    <div class="box">
+        <h3>Income vs Expenses</h3>
+
+        <div class="chart">
+        <!-- Aug -->
+        <div class="month">
+            <div class="bars">
+                <div class="bar income" style="height:60%"></div>
+                <div class="bar expense" style="height:38%"></div>
+            </div>
+            <span>Aug</span>
+        </div>
+
+        <!-- Sep -->
+        <div class="month">
+            <div class="bars">
+                <div class="bar income" style="height:70%"></div>
+                <div class="bar expense" style="height:42%"></div>
+            </div>
+            <span>Sep</span>
+        </div>
+
+        <!-- Oct -->
+        <div class="month">
+            <div class="bars">
+                <div class="bar income" style="height:66%"></div>
+                <div class="bar expense" style="height:35%"></div>
+            </div>
+            <span>Oct</span>
+        </div>
+
+        <!-- Nov -->
+        <div class="month">
+            <div class="bars">
+                <div class="bar income" style="height:74%"></div>
+                <div class="bar expense" style="height:40%"></div>
+            </div>
+            <span>Nov</span>
+        </div>
+
+        <!-- Dec -->
+        <div class="month">
+            <div class="bars">
+                <div class="bar income" style="height:82%"></div>
+                <div class="bar expense" style="height:48%"></div>
+            </div>
+            <span>Dec</span>
+        </div>
+
+        <!-- Jan -->
+        <div class="month">
+            <div class="bars">
+                <div class="bar income" style="height:83%"></div>
+                <div class="bar expense" style="height:38%"></div>
+            </div>
+            <span>Jan</span>
+        </div>
+    </div>
+
+    <!-- Legend -->
+    <div class="legend">
+        <div><span class="dot income-dot"></span> Income</div>
+        <div><span class="dot expense-dot"></span> Expenses</div>
+    </div>
+    </div>
+
+    <!-- Subscriptions -->
+    <div class="box">
+        <h3>Recurring Subscriptions <span class="right">$1,933.96 / mo</span></h3>
+
+        <div class="sub"><span>Netflix</span><strong>$15.99</strong></div>
+        <div class="sub"><span>Spotify</span><strong>$9.99</strong></div>
+        <div class="sub"><span>iCloud</span><strong>$2.99</strong></div>
+        <div class="sub"><span>Adobe CC</span><strong>$54.99</strong></div>
+        <div class="sub"><span>Rent</span><strong>$1850.00</strong></div>
+    </div>
+
+</div>
+</body>
+</html>
